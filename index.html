@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dobu Degen Onboarder</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      background: linear-gradient(135deg, #fff200, #ffea61);
+      color: #111;
+      overflow-x: hidden;
+    }
+    h1, h2, h3 {
+      text-align: center;
+    }
+    .clipart {
+      position: absolute;
+      width: 80px;
+      opacity: 0.4;
+      animation: float 10s infinite linear;
+    }
+    @keyframes float {
+      from { transform: translateY(100vh) rotate(0deg); }
+      to { transform: translateY(-200px) rotate(360deg); }
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      margin: 10px;
+      background: #ff5c5c;
+      color: #fff;
+      border-radius: 12px;
+      cursor: pointer;
+      font-weight: bold;
+      animation: wiggle 1s infinite;
+    }
+    @keyframes wiggle {
+      0%, 100% { transform: rotate(-2deg); }
+      50% { transform: rotate(2deg); }
+    }
+    .leaderboard {
+      max-width: 600px;
+      margin: auto;
+      background: #fff;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    }
+    .leaderboard ol {
+      list-style: none;
+      padding: 0;
+    }
+    .leaderboard li {
+      background: #f9f9f9;
+      margin: 8px 0;
+      padding: 10px;
+      border-radius: 12px;
+      font-size: 18px;
+    }
+    .gold { background: gold; font-weight: bold; }
+    .silver { background: silver; font-weight: bold; }
+    .bronze { background: #cd7f32; font-weight: bold; color: #fff; }
+  </style>
+</head>
+<body>
+  <h1>Dobu 🚀 Meme Onboarder</h1>
+  <h3>Fun-based Solana Meme Referral Leaderboard</h3>
+
+  <div class="leaderboard">
+    <h2>Leaderboard 🏆</h2>
+    <ol>
+      <li class="gold">1. degenMaxi — 42 referrals 🏆</li>
+      <li class="silver">2. pepeLord — 37 referrals 🥈</li>
+      <li class="bronze">3. wojakHodl — 28 referrals 🥉</li>
+      <li>4. solChad — 20 referrals</li>
+      <li>5. moonBag — 19 referrals</li>
+      <li>6. rugSurvivor — 15 referrals</li>
+      <li>7. normie69 — 12 referrals</li>
+      <li>8. dexfarmer — 9 referrals</li>
+      <li>9. airDropHunter — 7 referrals</li>
+      <li>10. vitalikNot — 5 referrals</li>
+    </ol>
+  </div>
+
+  <center>
+    <div class="btn">🔥 Copy Referral Link</div>
+    <div class="btn">🚀 Join Telegram</div>
+    <div class="btn">💎 Follow on X</div>
+  </center>
+
+  <!-- Meme Cliparts in background -->
+  <img src="https://cryptologos.cc/logos/solana-sol-logo.png" class="clipart" style="left:5%; animation-delay:0s;">
+  <img src="https://upload.wikimedia.org/wikipedia/en/5/53/Doge_meme.jpg" class="clipart" style="left:20%; animation-delay:2s;">
+  <img src="https://upload.wikimedia.org/wikipedia/en/9/9a/Trollface_non-free.png" class="clipart" style="left:40%; animation-delay:4s;">
+  <img src="https://upload.wikimedia.org/wikipedia/en/6/6a/Pepe_the_Frog.png" class="clipart" style="left:60%; animation-delay:6s;">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Wojak_cropped.png" class="clipart" style="left:80%; animation-delay:8s;">
+
+</body>
+</html>
